@@ -32,3 +32,6 @@ Analyzes delivery status, shipping delays, shipment volume, and customer segment
 - Monitor shipment delays.
 - Identify operational improvement opportunities.
 
+  <img width="600" height="800" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/a08986c4-d0ab-4aba-9e5b-e933d2cb784f" />
+
+
