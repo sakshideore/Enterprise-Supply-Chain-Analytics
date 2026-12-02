@@ -102,6 +102,7 @@ SELECT COUNT(*) AS total_records,
     COUNTIF(actual_shipping_days IS NULL) AS missing_actual_days,
     COUNTIF(scheduled_shipping_days IS NULL) AS missing_scheduled_days
 FROM supply-chain-intelligence-2026.supply_chain_staging.stg_shipping;
+
 #Create_fact_orders
 CREATE OR REPLACE TABLE
 supply-chain-intelligence-2026.supply_chain_analytics.fact_orders AS
@@ -126,7 +127,7 @@ SELECT
 FROM supply-chain-intelligence-2026.supply_chain_staging.stg_orders`
 WHERE order_id IS NOT NULL AND order_item_id IS NOT NULL;
 
-#Create_fact_
+#Create_fact_shipments
 CREATE OR REPLACE TABLE 
   supply-chain-intelligence-2026.supply_chain_analytics.fact_shipments AS
 SELECT
