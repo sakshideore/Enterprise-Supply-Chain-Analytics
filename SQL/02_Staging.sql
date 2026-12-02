@@ -43,7 +43,7 @@ SELECT DISTINCT
     Product Description` AS product_description,
     Product Status` AS product_status
 FROM supply-chain-intelligence-2026.supply_chain_raw.dataco_supply_chain_raw`
-WHERE Product Card Id` IS NOT NULL;
+WHERE Product Card Id IS NOT NULL;
 #Validate
 SELECT
     COUNT(*) AS total_product_records,
