@@ -124,7 +124,7 @@ SELECT
     order_item_quantity,
     order_item_discount,
     order_item_total
-FROM supply-chain-intelligence-2026.supply_chain_staging.stg_orders`
+FROM supply-chain-intelligence-2026.supply_chain_staging.stg_orders
 WHERE order_id IS NOT NULL AND order_item_id IS NOT NULL;
 
 #Create_fact_shipments
@@ -157,7 +157,7 @@ SELECT
     product_price,
     product_description,
     product_status
-FROM supply-chain-intelligence-2026.supply_chain_staging.stg_products`
+FROM supply-chain-intelligence-2026.supply_chain_staging.stg_products
 WHERE product_id IS NOT NULL
 QUALIFY
     ROW_NUMBER() OVER (
