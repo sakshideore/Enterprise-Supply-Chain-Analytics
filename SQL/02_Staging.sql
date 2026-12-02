@@ -93,7 +93,7 @@ SELECT
             THEN 'Late'
         ELSE 'On Time'
     END AS calculated_delivery_status
-FROM supply-chain-intelligence-2026.supply_chain_raw.dataco_supply_chain_raw`
+FROM supply-chain-intelligence-2026.supply_chain_raw.dataco_supply_chain_raw
 WHERE Order Item Id` IS NOT NULL;
 #Validate
 SELECT COUNT(*) AS total_records,
